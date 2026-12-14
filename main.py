@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-LINE = "Today is National Second Cup of Tea Day: the first one was just a rehearsal."
+LINE = "Today is International Find the Other Sock Day: ceremonies are held at laundry baskets everywhere, attendance is mandatory, pairs are not."
 
 
 def main() -> None:
